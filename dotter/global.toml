@@ -41,7 +41,6 @@ concat = "dotter/helpers/concat.rhai"
 "aconfmgr/files/etc/modprobe.d/nvidia.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/etc/modprobe.d/nvidia.conf", if = "dotter.packages.nvidia" }
 "aconfmgr/files/etc/mullvad-vpn/settings.json" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/etc/mullvad-vpn/settings.json", if = "dotter.packages.mullvad-vpn" }
 "aconfmgr/files/etc/pacman.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/etc/pacman.conf", if = "dotter.packages.pacman" }
-"aconfmgr/files/etc/sddm.conf.d/kde_settings.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/etc/sddm.conf.d/kde_settings.conf", if = "dotter.packages.kde" }
 "aconfmgr/files/etc/ssh/sshd_config.d/90-override.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/etc/ssh/sshd_config.d/90-override.conf", if = "dotter.packages.sshd" }
 "aconfmgr/files/etc/sudoers" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/etc/sudoers" }
 "aconfmgr/files/etc/systemd/network/10-ethernet.network" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/etc/systemd/network/10-ethernet.network", if = "systemd-networkd.ethernet" }
@@ -52,7 +51,6 @@ concat = "dotter/helpers/concat.rhai"
 "aconfmgr/files/etc/wsl.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/etc/wsl.conf", if = "dotter.packages.wsl" }
 "aconfmgr/files/etc/xdg/reflector/reflector.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/etc/xdg/reflector/reflector.conf" }
 "aconfmgr/files/usr/lib/systemd/system/systemd-networkd-wait-online.service" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/usr/lib/systemd/system/systemd-networkd-wait-online.service", if = "dotter.packages.systemd-networkd" }
-"aconfmgr/files/usr/share/sddm/themes/breeze/theme.conf.user" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/usr/share/sddm/themes/breeze/theme.conf.user", if = "dotter.packages.kde" }
 
 [alacritty.files]
 "alacritty/alacritty.toml" = "$XDG_CONFIG_HOME/alacritty.toml"

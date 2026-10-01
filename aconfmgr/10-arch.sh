@@ -49,10 +49,9 @@ AddPackage unzip # For extracting and viewing files in .zip archives
 {{#if dotter.packages.kde}}AddPackage kscreen # KDE screen management software{{/if}}
 {{#if dotter.packages.kde}}AddPackage ktorrent # A powerful BitTorrent client for KDE{{/if}}
 {{#if dotter.packages.kde}}AddPackage plasma-desktop # KDE Plasma Desktop{{/if}}
+{{#if dotter.packages.kde}}AddPackage plasma-login-manager # Plasma Login Manager{{/if}}
 {{#if dotter.packages.kde}}AddPackage plasma-pa # Plasma applet for audio volume management using PulseAudio{{/if}}
 {{#if dotter.packages.kde}}AddPackage plasma-systemmonitor # An interface for monitoring system sensors, process information and other system resources{{/if}}
-{{#if dotter.packages.kde}}AddPackage sddm # QML based X11 and Wayland display manager{{/if}}
-{{#if dotter.packages.kde}}AddPackage sddm-kcm # KDE Config Module for SDDM{{/if}}
 {{#if dotter.packages.kde}}AddPackage spectacle # KDE screenshot capture utility{{/if}}
 {{#if dotter.packages.kde}}AddPackage wl-clipboard # Command-line copy/paste utilities for Wayland{{/if}}
 {{#if dotter.packages.kde}}AddPackage xdg-desktop-portal-kde # A backend implementation for xdg-desktop-portal using Qt/KF5{{/if}}
@@ -131,8 +130,7 @@ CreateLink '/etc/localtime' '/usr/share/zoneinfo/{{shell.LocalTimeZone}}'
 {{#if dotter.packages.jellyfin}}SetFileProperty /etc/jellyfin/jellyfin.env owner jellyfin{{/if}}
 {{#if dotter.packages.jellyfin}}SetFileProperty /etc/jellyfin/logging.json group jellyfin{{/if}}
 {{#if dotter.packages.jellyfin}}SetFileProperty /etc/jellyfin/logging.json owner jellyfin{{/if}}
-{{#if dotter.packages.kde}}CopyFile '/etc/sddm.conf.d/kde_settings.conf'{{/if}}
-{{#if dotter.packages.kde}}CreateFile '/etc/sddm.conf' > /dev/null{{/if}}
+{{#if dotter.packages.kde}}CopyFile '/var/lib/plasmalogin/wallpapers/archlogo.png'{{/if}}
 {{#if dotter.packages.linux}}CopyFile '/boot/loader/entries/arch-fallback.conf' 755{{/if}}
 {{#if dotter.packages.linux}}CopyFile '/boot/loader/entries/arch.conf' 755{{/if}}
 {{#if dotter.packages.linux}}CopyFile '/boot/loader/loader.conf' 755{{/if}}

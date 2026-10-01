@@ -30,8 +30,8 @@ fi
 {{/if}}
 {{#if dotter.packages.kde}}
 
-if ! systemctl is-enabled sddm.service > /dev/null; then
-    sudo systemctl enable sddm.service
+if ! systemctl is-enabled plasmalogin.service >/dev/null; then
+    sudo systemctl enable plasmalogin.service
 fi
 {{/if}}
 {{#if dotter.packages.linux}}
