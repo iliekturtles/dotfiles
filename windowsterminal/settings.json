@@ -120,7 +120,7 @@
                 "hidden": false,
                 "name": "Git Bash",
                 "source": "Git",
-                "startingDirectory": "D:\\Code"
+                "startingDirectory": {{json_to_str (trim_end (command_output (concat "cygpath -w " shell.SOURCE_HOME)))}}
             },
             {
                 "commandline": "%SystemRoot%\\System32\\cmd.exe",

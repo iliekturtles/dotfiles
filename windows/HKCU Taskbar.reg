@@ -3,8 +3,13 @@ Windows Registry Editor Version 5.00
 [HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
 "EnableSnapAssistFlyout"=dword:00000000
 "EnableTaskGroups"=dword:00000000
+"ExtendedUIHoverTime"=dword:FFFFFFFF
+"IconSizePreference"=dword:00000000
 "ShowTaskViewButton"=dword:00000000
 "SnapAssist"=dword:00000000
+"TaskbarAl"=dword:00000000
 "TaskbarBadges"=dword:00000000
 "TaskbarGlomLevel"=dword:00000002
-"ExtendedUIHoverTime"=dword:FFFFFFFF
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Search]
+"SearchboxTaskbarMode"=dword:00000000
