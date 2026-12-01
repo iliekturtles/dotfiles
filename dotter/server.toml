@@ -1,0 +1,19 @@
+# Hard link to $HOSTNAME:
+# ln "dotter/server.toml" "dotter/$HOSTNAME.toml"
+includes = ["dotter/windows.toml", "dotter/local-includes.toml"]
+packages = [
+	"bash",
+	"delta",
+	"git",
+	"neovim",
+	"ripgrep",
+	"ssh",
+	"starship",
+	"windows",
+	"windowsterminal",
+	"winget",
+]
+
+#[variables.shell]
+#SOURCE_HOME = "/d/..."
+
