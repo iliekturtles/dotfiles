@@ -4,6 +4,8 @@ concat = "dotter/helpers/concat.rhai"
 [aconfmgr.files]
 "aconfmgr/10-arch.sh" = "$XDG_CONFIG_HOME/aconfmgr/10-arch.sh"
 "aconfmgr/files/boot/loader/entries/arch-fallback.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/boot/loader/entries/arch-fallback.conf", if = "dotter.packages.linux" }
+"aconfmgr/files/usr/lib/firefox/defaults/pref/autoconfig.js" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/usr/lib/firefox/defaults/pref/autoconfig.js", if = "dotter.packages.firefox" }
+"aconfmgr/files/usr/lib/firefox/mozilla.cfg" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/usr/lib/firefox/mozilla.cfg", if = "dotter.packages.firefox" }
 "aconfmgr/files/boot/loader/entries/arch-g14-fallback.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/boot/loader/entries/arch-g14-fallback.conf", if = "linux.g14" }
 "aconfmgr/files/boot/loader/entries/arch-g14.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/boot/loader/entries/arch-g14.conf", if = "linux.g14" }
 "aconfmgr/files/boot/loader/entries/arch-lts-fallback.conf" = { type = "template", target = "$XDG_CONFIG_HOME/aconfmgr/files/boot/loader/entries/arch-lts-fallback.conf", if = "linux.lts" }

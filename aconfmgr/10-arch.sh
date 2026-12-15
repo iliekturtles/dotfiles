@@ -117,6 +117,8 @@ CopyFile '/etc/locale.gen'
 CopyFile '/etc/sudoers'
 CopyFile '/etc/xdg/reflector/reflector.conf'
 CreateLink '/etc/localtime' '/usr/share/zoneinfo/{{shell.LocalTimeZone}}'
+{{#if dotter.packages.firefox}}CopyFile '/usr/lib/firefox/defaults/pref/autoconfig.js'{{/if}}
+{{#if dotter.packages.firefox}}CopyFile '/usr/lib/firefox/mozilla.cfg'{{/if}}
 {{#if dotter.packages.jellyfin}}CopyFile /etc/jellyfin/encoding.xml '' jellyfin jellyfin{{/if}}
 {{#if dotter.packages.jellyfin}}CopyFile /etc/jellyfin/logging.default.json '' jellyfin jellyfin{{/if}}
 {{#if dotter.packages.jellyfin}}CopyFile /etc/jellyfin/migrations.xml '' jellyfin jellyfin{{/if}}
