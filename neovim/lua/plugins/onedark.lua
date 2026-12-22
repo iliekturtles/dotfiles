@@ -11,6 +11,10 @@ return {
       colors = {
         bg0 = "#16181A",
       },
+      highlights = {
+        MCursor = { bg = "red", },
+        MCursorVisual = { bg = "blue", },
+      },
     },
   },
 }
