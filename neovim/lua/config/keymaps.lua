@@ -1,6 +1,21 @@
 -- Keymaps are automatically loaded on the VeryLazy event
 -- Default keymaps that are always set: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/keymaps.lua
 -- Add any additional keymaps here
+local mc = vim.api.nvim_create_namespace("nvim.multicursor")
+
+-- Map ), ( to rotate through multicursors.
+vim.keymap.set("n", ")", function()
+    local row, col = vim.pos.cursor(0):to_extmark()
+
+    vim.api.nvim_buf_set_extmark(0, mc, row, col, {})
+    vim.cmd('normal! ]C')
+  end, { desc = "Rotate to previous cursor" })
+vim.keymap.set("n", "(", function()
+    local row, col = vim.pos.cursor(0):to_extmark()
+
+    vim.api.nvim_buf_set_extmark(0, mc, row, col, {})
+    vim.cmd('normal! [C')
+  end, { desc = "Rotate to next cursor" })
 
 -- Map M-z to toggle zoom.
 Snacks.toggle.zoom():map("<M-z>")
